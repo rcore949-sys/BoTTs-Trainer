@@ -1,0 +1,12 @@
+{
+  "name": "bottstrainer",
+  "version": "1.0.0",
+  "description": "BoTTs Training Camp",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve . -l $PORT"
+  },
+  "dependencies": {
+    "serve": "^14.2.4"
+  }
+}
